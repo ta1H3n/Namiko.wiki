@@ -103,4 +103,4 @@ Useful Commands:
 * **!tch** - sets a **Team Join Log** channel.
 
 # Full Command List
--to be documented-
+-to be added-
