@@ -16,6 +16,7 @@ The following is a list of the main Namiko's features and details on how to use 
 1. [Reaction Images](#reaction-images)
 1. [Teams](#teams)
 1. [Server Settings](#server-settings)
+1. [Web Commands](#web-commands)
 1. [Full Command List](#full-command-list)
 ## Waifus
 Namiko has ~1000 handmade and tiered waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in [Namiko Test Realm.](https://discord.gg/W6Ru5sM)  
@@ -110,7 +111,7 @@ Useful Commands:
 * **!source** - tries to find the source of an image using SauceNao.
 * **!iqdb** - tries to find the source of an image using IQDB.
 * **!anime** - looks up an anime on MAL.
-* **!manga** - looks up an manga on MAL.
+* **!manga** - looks up a manga on MAL.
 
 # Full Command List
 -to be added-
