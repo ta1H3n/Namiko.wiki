@@ -5,7 +5,7 @@ You can find all the features and commands of Namiko here, and how to use them. 
 
 # Getting Started
 A list of the main features of Namiko, with details on how they work and how to use them.
-### Waifus
+## Waifus
 Namiko has ~1000 handmade waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in the [Namiko Test Realm.](https://discord.gg/W6Ru5sM)
 
 ***
@@ -17,7 +17,7 @@ Useful commands:
 
 Your last bought waifu will also appear on your profile. To see your profile use the **!profile** command. To change the waifu previewed on your profile you can use the **!sfw** command.
 
-### Banroulette
+## Banroulette
 Create a banroulette in a channel where users can join for a chance to be banned, while the others share rewards from a pool of Toasties.
 The banroulette can be fully customized: 
 * The ban duration in hours (0 - no ban)
@@ -35,13 +35,13 @@ Useful commands:
 
 Namiko will guide you through the process, it's pretty simple!
 
-### Currency & Gambling
+## Currency & Gambling
 -to be documented-
-### User Profile
+## User Profile
 -to be documented-
-### Reaction Images
+## Reaction Images
 -to be documented-
-### Teams
+## Teams
 -to be documented-
 
 # Full Command List
