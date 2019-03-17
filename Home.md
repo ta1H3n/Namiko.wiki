@@ -84,7 +84,7 @@ Useful Commands:
 Role based teams can be made, where a *leader* can invite users to their team, and if they accept they will be given the teams role. Invites expire in 24 hours. The leader roles must be assigned manually.  
 
 Useful Commands:
-* **!nt** - creates a new team.
+* **!nt** - creates a new team with selected roles.
 * **!invite** - invite a user to your team. **Team Leader only.**
 * **!join** - accept an invitation.
 * **!leaveteam** - leave your team.
@@ -102,6 +102,15 @@ Useful Commands:
 * **!blch** - blacklists a channel, disabling Namiko commands in that channel.
 * **!jch** - sets a **Server Join Log** channel.
 * **!tch** - sets a **Team Join Log** channel.
+
+## Web Commands
+Commands using various internet services.  
+
+Useful Commands:
+* **!source** - tries to find the source of an image using SauceNao.
+* **!iqdb** - tries to find the source of an image using IQDB.
+* **!anime** - looks up an anime on MAL.
+* **!manga** - looks up an manga on MAL.
 
 # Full Command List
 -to be added-
