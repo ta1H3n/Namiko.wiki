@@ -6,7 +6,7 @@ You can find all the features and commands of Namiko here, and how to use them. 
 # Getting Started
 A list of the main features of Namiko, with details on how they work and how to use them.
 ## Waifus
-Namiko has ~1000 handmade and tiered waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in the [Namiko Test Realm.](https://discord.gg/W6Ru5sM)
+Namiko has ~1000 handmade and tiered waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in [Namiko Test Realm.](https://discord.gg/W6Ru5sM)
 
 ***
 Useful commands:
