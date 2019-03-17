@@ -5,7 +5,8 @@ Welcome to the Namiko wiki!
 You can find all the features and commands of Namiko here, and how to use them. This wiki **does not** contain instructions on how to set-up and host Namiko on your own.
 
 # Getting Started
-Namiko's prefix can be changed by using the `!sp [new_prefix]` command and replacing `[new_prefix]` with your desired prefix. The default is `!` and it will be used in this wiki. Mentioning Namiko can also be used as a prefix e.g. `@Namiko sp [new_prefix]`.  
+Namiko's prefix can be changed by using the `!sp [new_prefix]` command and replacing `[new_prefix]` with your desired prefix. The default is `!` and it will be used in this wiki. Mentioning Namiko can also be used as a prefix e.g. `@Namiko sp [new_prefix]`. Type `!help` or `!help [command]` in a server with Namiko for a list of commands and command usage instructions.
+
 The following is a list of the main Namiko's features and details on how to use them.  
 ## Contents
 1. [Waifus](#waifus)
@@ -79,7 +80,27 @@ Useful Commands:
 * **!image** - sends a specific image by it's ID.
 
 ## Teams
--to be documented-
+Role based teams can be made, where a *leader* can invite users to their team, and if they accept they will be given the teams role. Invites expire in 24 hours. The leader roles must be assigned manually.  
+
+Useful Commands:
+* **!nt** - creates a new team.
+* **!invite** - invite a user to your team. **Team Leader only.**
+* **!join** - accept an invitation.
+* **!leaveteam** - leave your team.
+* **!kick** - kick a user from your team. **Team Leader only.**
+* **!team** - view details about a team.
+
+## Server Settings
+Various settings for the server, such as welcome messages, server join logs, team join logs, public roles and blacklisting channels. 
+
+Useful Commands:
+* **!spr** - sets a role as public, where anyone can gain the role by typing: `!role [role_name]`.
+* **!role** - gives or removes a public role from you.
+* **!prl** - lists the public roles.
+* **!wch** - sets a **Welcome Channel**.
+* **!blch** - blacklists a channel, disabling Namiko commands in that channel.
+* **!jch** - sets a **Server Join Log** channel.
+* **!tch** - sets a **Team Join Log** channel.
 
 # Full Command List
 -to be documented-
