@@ -68,6 +68,7 @@ Useful Commands:
 * **!flip** - flip a coin for a 50/50 chance to win or lose toasties.
 * **!blackjack** - play blackjack with a bet of toasties.
 * **!give** - give toasties to someone else.
+
 If Namiko has less than 200,000 toasties, every hour she has a 1/5 chance to steal 1% of toasties from every user.
 
 ## Reaction Images
