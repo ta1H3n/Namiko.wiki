@@ -5,7 +5,9 @@ Welcome to the Namiko wiki!
 You can find all the features and commands of Namiko here, and how to use them. This wiki **does not** contain instructions on how to set-up and host Namiko on your own.
 
 # Getting Started
-Namiko's prefix can be changed by using the `!sp [new_prefix]` command and replacing `[new_prefix]` with your desired prefix. The default is `!` and it will be used in this wiki. Mentioning Namiko can also be used as a prefix e.g. `@Namiko sp [new_prefix]`. Type `!help` or `!help [command]` in a server with Namiko for a list of commands and command usage instructions.
+Namiko's prefix can be changed by using the `!sp [new_prefix]` command and replacing `[new_prefix]` with your desired prefix. The default is `!` and it will be used in this wiki. Mentioning Namiko can also be used as a prefix e.g. `@Namiko sp [new_prefix]`.  
+
+Type `!help` or `!help [command]` in a server with Namiko for a list of commands and command usage instructions.
 
 The following is a list of the main Namiko's features and details on how to use them.  
 ## Contents
