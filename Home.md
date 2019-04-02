@@ -1,4 +1,7 @@
 ![](https://i.imgur.com/Iw3SsqS.png)
+<a href="https://discordbots.org/bot/418823684459855882" >
+  <img src="https://discordbots.org/api/widget/status/418823684459855882.svg" alt="Namiko" />
+</a>
 # Namiko
 Welcome to the Namiko wiki!
 
