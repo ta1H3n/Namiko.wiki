@@ -3,11 +3,11 @@
   <img src="https://discordbots.org/api/widget/status/418823684459855882.svg" alt="Namiko" />
 </a>
 # Namiko
-Welcome to the Namiko wiki!
-
-You can find all the features and commands of Namiko here, and how to use them. This wiki **does not** contain instructions on how to set-up and host Namiko on your own.
+You can find all the features and commands of Namiko here, and how to use them. This page **does not** contain instructions on how to set-up and host Namiko on your own.
 
 # Getting Started
+[Invite Namiko to your server](https://discordapp.com/oauth2/authorize?client_id=418823684459855882&scope=bot&permissions=268707844)  
+
 Namiko's prefix can be changed by using the `!sp [new_prefix]` command and replacing `[new_prefix]` with your desired prefix. The default is `!` and it will be used in this wiki. Mentioning Namiko can also be used as a prefix e.g. `@Namiko sp [new_prefix]`.  
 
 Type `!help` or `!help [command]` in a server with Namiko for a list of commands and command usage instructions.
@@ -24,13 +24,15 @@ The following is a list of the main Namiko's features and details on how to use 
 1. [Web Commands](#web-commands)
 1. [Full Command List](#full-command-list)
 ## Waifus
-Namiko has ~1000 handmade and tiered waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in [Namiko Test Realm.](https://discord.gg/W6Ru5sM)  
+Namiko has ~1000 handmade and tiered waifus from anime, games and more. They were all carefully made by our users, per request and per popularity. You can ask our insiders to create a waifu for you in [Namiko Test Realm.](https://discord.gg/W6Ru5sM)
 
 Useful commands:
 * **!waifu** - Searches for a waifu in the database, based on their name or source. If more than one match is found it returns a list. Searching for the short ID name will always return the specific waifu.
 * **!waifushop** - Shows a list of waifus currently for sale, resets every 12 hours.
 * **!givewaifu** - You can trade waifus with other users.
 * **!waifus** - shows a list of the waifus you have.
+* **!ww** - add a waifu to your wishlist. Namiko will dm you if the waifu goes for sale, and you will be listed on the waifu card. Limited to 5.
+* **!wwl** - shows yours or another users waifu wishlist.
 
 Your last bought waifu will also appear on your profile. To see your profile use the **!profile** command. To change the waifu previewed on your profile you can use the **!sfw** command.
 
