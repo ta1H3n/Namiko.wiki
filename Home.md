@@ -156,8 +156,8 @@ All of Namiko's commands, excluding some technical, host only commands.
 ## Currency
 * **Blackjack** - Starts a game of blackjack.
 **Usage**: `!bj [amount]`.
-* **Daily** - Gives daily toasties..
-* **Weekly** - Gives weekly toasties..
+* **Daily** - Gives daily toasties.
+* **Weekly** - Gives weekly toasties.
 * **Flip** - Flip a coin for toasties, defaults to tails.
 **Usage**: `!flip [amount] [heads_or_tails]`.
 * **Balance** - Shows amount of toasties.
@@ -185,9 +185,9 @@ All of Namiko's commands, excluding some technical, host only commands.
 * **Image** - Sends a reaction image by id.
 **Usage**: `!i [id]`.
 * **NewImage** - Adds a new image to the database.
-**Usage**: `!ni [name] [url_or_attachment]`.
+**Usage**: `!ni [name] [url_or_attachment]`. **Insider/Admin only**.
 * **DeleteImage** - Deletes image from the database using the id.
-**Usage**: `di [id]`.
+**Usage**: `di [id]`. **Insider/Admin only**.
 
 ## Roles
 * **Role** - Adds or removes a public role from the user.
@@ -283,26 +283,26 @@ Limited to 5.
 * **RemoveWaifuWish** - Removes a waifu from your wishlist.
 **Usage**: `!rww [waifu]`.
 
-## WaifuEditing
+## WaifuEditing (Insider Only)
 * **NewWaifu** - Adds a waifu to the database.
-**Usage**: `!nw [name] [tier(1-3)] [image_url]`. **Insider only.**
+**Usage**: `!nw [name] [tier(1-3)] [image_url]`.
 * **DeleteWaifu** - Removes a waifu from the database.
-**Usage**: `!dw [name]`. **Insider only.**
+**Usage**: `!dw [name]`.
 * **WaifuFullName** - Changes the full name of a waifu.
-**Usage**: `!wfn [name] [fullname]`. **Insider only.**
+**Usage**: `!wfn [name] [fullname]`.
 * **WaifuDescription** - Changes the description of a waifu.
-**Usage**: `!wd [name] [description]`. **Insider only.**
+**Usage**: `!wd [name] [description]`.
 * **WaifuSource** - Changes the source of a waifu.
-**Usage**: `!ws [name] [source]`. **Insider only.**
+**Usage**: `!ws [name] [source]`.
 * **WaifuTier** - Changes the tier of a waifu.
-**Usage**: `!wt [name] [tier(1-3)]`. **Insider only.**
+**Usage**: `!wt [name] [tier(1-3)]`.
 * **WaifuImage** - Changes the image of a waifu.
-**Usage**: `!wi [name] [image_url]`. **Insider only.**
+**Usage**: `!wi [name] [image_url]`.
 * **RenameWaifu** - Change a waifu's primary name.
-**Usage**: `!rw [oldName] [newName]`. **Insider only.**
+**Usage**: `!rw [oldName] [newName]`.
 * **AutocompleteWaifu** - Auto completes a waifu using MAL.
-**Usage**: `!acw [name] [MAL_ID]`. **Insider only.**
-* **ResetWaifuShop** - Resets the waifu shop contents.. **Insider only.**
+**Usage**: `!acw [name] [MAL_ID]`. 
+* **ResetWaifuShop** - Resets the waifu shop contents.
 
 ## Web
 * **IQDB** - Finds the source of an image in iqdb.
