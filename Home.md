@@ -77,7 +77,7 @@ Useful Commands:
 * **!marry** - marry another user.
 
 ## Currency and Gambling
-The currency is Toasties, and is server exclusive. Toasties can be used to buy waifus, or trade with other users. Toasties can be gambled, and Namiko's balance acts as the casino balance - meaning that if you gamble, you win or lose toasties from Namiko's balance. Namiko starts off with a balance of 1 million. This stops absurd of amounts of toasties being won - preventing ruining of the game experience. Namiko gains a small amount of your dailies and weeklies, based on how much you have, how much she has, and the whole net amount in the server.  
+The currency is Toasties, and is server exclusive. Toasties can be used to buy waifus, or trade with other users. Toasties can be gambled, and Namiko's balance acts as the casino balance - meaning that if you gamble, you win or lose toasties from Namiko's balance. Namiko starts off with a balance of 1 million. This stops absurd of amounts of toasties being won - keeping the economy more balanced. Namiko gains a small amount of your dailies and weeklies, based on how much you have, how much she has, and the whole net amount in the server.  
 
 Useful Commands:
 * **!bal** - view a users balance.
