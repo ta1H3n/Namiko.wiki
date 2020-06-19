@@ -25,6 +25,7 @@ Namiko now has premium upgrades! Both for users and for servers! You can find th
 ## Contents
 1. [Waifus](#waifus)
 1. [Banroulette](#banroulette)
+1. [Music](#music)
 1. [User Profile](#user-profile)
 1. [Currency & Gambling](#currency-and-gambling)
 1. [Reaction Images](#reaction-images)
@@ -62,6 +63,19 @@ Useful commands:
 * **!cbr** - cancel the banroulette.
 
 Namiko will guide you through the process, it's really simple!
+
+## Music
+High quality music module available for 5$/month. Supports many sources including youtube, twitch and mixer. Unlimited song length and up to 500 song queue length. Volume control, repeat, loop and shuffle. Possibility to limit music controls to a role. Create and save your own playlists. And Namiko will talk to you in voice chat ^^
+
+Useful Commands:
+* **!play** - play a song. Supports links or a search.
+* **!quickplay** - automatically picks the first result of search.
+* **!playnext** - same as play but puts the song in front of the queue.
+* **!skip** - skip a song.
+* **!loop** - loop the queue.
+* **!saveplaylist** - saves the current queue as a playlist.
+* **!loadplaylist** - load a saved playlist into the queue.
+* **!volume** - control music volume.
 
 ## User Profile
 Full profile customization. You can set an image, quote and a color for yourself. You can also display your favorite waifu on your profile, it's the last you bought by default. The quote, color and image is shared across all servers, but the waifu is not.  
