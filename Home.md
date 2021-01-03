@@ -149,6 +149,9 @@ Useful Commands:
 # Full Command List
 All of Namiko's commands, excluding some technical, host only commands.
 
+Last updated: **12 Jun 2019**<br>
+Please go to the [website](https://namiko.moe/Commands) for an up-to-date list of commands.
+
 ## Banroulettes
 * **NewBanroulette** - Starts a new game of ban roulette, where one participant is randomly banned from the server. Winners split toasties from the reward pool.
 **Usage**: `!nbr [ban_length_in_hours] [required_role_name-optional]`.
